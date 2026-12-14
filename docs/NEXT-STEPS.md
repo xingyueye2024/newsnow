@@ -2,13 +2,14 @@
 
 ## Metadata
 - Schema: handoff-v2
-- Updated: 2026-10-31T14:43:27+00:00
+- Updated: 2026-12-14T21:38:40+08:00
 - Tool: Codex
-- Branch: codex/ai-footer-20261031
-- HEAD: 8870923ea31174483eb5e0d8f3eba9454d58d3c4
-- Working tree: dirty
+- Branch: main
+- HEAD: 24f3c4ee18994bf95b48ad3b19e6198d46a59eff
+- Working tree: Scoped Vite dependency release
 
 ## Current outcome
+- 2026-12-14 CVE-2026-140097. Updated the Vite dependency and lock on 24f3c4ee18. Isolated install and project build passed. Network settings unchanged. Verify the deployment receipt and runtime revision before marking live.
 - Owner-requested AI assistant footer implemented and production-build verified; existing product state preserved at baseline 8870923ea31174483eb5e0d8f3eba9454d58d3c4. Existing release/observer tasks are not superseded.
 
 ## Delivery ladder
